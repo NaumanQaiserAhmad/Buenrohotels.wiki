@@ -7,7 +7,9 @@ This project is a hotel booking application built using Flutter, designed to all
 **2. Features**
 
 Hotel Listings: Displays hotel name, image, price per night, and rating.
+
 Favorites Management: Add/remove hotels from favorites with persistent storage.
+
 Multi-tab Navigation: Organized tabs for Overview, Hotels, Favorites, and Account.
 
 **3. Project Structure**
@@ -15,7 +17,9 @@ Multi-tab Navigation: Organized tabs for Overview, Hotels, Favorites, and Accoun
 The project follows a layered architecture for maintainability:
 
 Presentation Layer: User interface components.
+
 Domain Layer: Core business logic and entities.
+
 Data Layer: Data models, repositories, and storage.
 
 **4. Prerequisites**
@@ -27,20 +31,26 @@ Dart SDK
 Android Studio or Xcode (for Android/iOS development)
 CocoaPods (for iOS)
 
-5. How to Run the Project
+**5. How to Run the Project**
+
 Step 1: Clone the Repository
 
 Step 2: Install Dependencies
 
 Step 3: Set Up the Environment
-Android:
+
+**Android:**
+
 Ensure Android Studio is installed and configured.
 
-iOS:
+**iOS:**
+
 pod install
 
 Step 4: Run the Application
+
 To run on Android Emulator:
 flutter run -d <emulator_id>
+
 To run on iOS Simulator:
 flutter run -d <simulator_id>
